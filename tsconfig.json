@@ -4,10 +4,37 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/admin-monorepo-e2e"
+      "path": "./apps/qoinpayout"
     },
     {
-      "path": "./apps/admin-monorepo"
+      "path": "./apps/qoinhub"
+    },
+    {
+      "path": "./apps/qoinapp"
+    },
+    {
+      "path": "./packages/ui"
+    },
+    {
+      "path": "./packages/auth"
+    },
+    {
+      "path": "./packages/api-client"
+    },
+    {
+      "path": "./packages/utils"
+    },
+    {
+      "path": "./packages/config"
+    },
+    {
+      "path": "./packages/types"
+    },
+    {
+      "path": "./apps/qoinservice-e2e"
+    },
+    {
+      "path": "./apps/qoinservice"
     }
   ]
 }
